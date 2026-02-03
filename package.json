@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "serve": "next dev",
     "build": "next build",
     "start": "next start"
   },
@@ -16,6 +17,8 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "typescript": "^5"
-  }
+    "typescript": "^5",
+    "nx": "22.4.4"
+  },
+  "nx": {}
 }
